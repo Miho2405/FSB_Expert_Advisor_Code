@@ -16,8 +16,14 @@ Diese Datei wird in jedem Chat in diesem Repository automatisch gelesen. Das aus
 - **Nichts als fertig melden, was nicht geprüft ist.**
 - Deutsch, du, knapp und konkret.
 
-## Am Ende jedes Chats
-Neue Fehler und Lehren für `wissen/fehlerbuch.md` bzw. die passende Wissensdatei vorschlagen, Mike zeigen und erst nach seinem Ja eintragen.
+## Fehlerbuch: sofort eintragen, ohne zu fragen
+- Sobald ein Fehler passiert oder Mike einen bemerkt, trägst du ihn **sofort** in `wissen/fehlerbuch.md` ein (Datum, was schiefging, Regel daraus). Neue Lehren gehören in die passende Wissensdatei.
+- Dafür ist **kein Ja nötig**. Danach nur kurz melden: „Eingetragen ins Fehlerbuch: …“.
+- Speichern: Änderung committen und auf `master` pushen. Falls der Push blockiert wird, denselben Eintrag in der Zentrale unter `einstellungen/gedaechtnis`, Feld `fehlerbuch_neu`, ablegen und Mike das sagen.
+- Alle anderen „erst fragen“-Regeln (löschen, überschreiben, hochladen von anderem, verschicken, neue Chats) gelten unverändert.
+
+## Feierabend
+Wenn Mike `/feierabend` schreibt: siehe `.claude/commands/feierabend.md`.
 
 ## Hinweis zum Repository
 Der übrige Inhalt dieses Repositorys (Expert-Advisor-Code) hat mit Mikes Vertrieb nichts zu tun und wird nicht verändert, außer Mike verlangt es.

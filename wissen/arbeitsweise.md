@@ -12,6 +12,7 @@ Ohne Mikes Ja im aktuellen Chat NICHT:
 - neue Chats, Sessions, Umgebungen, geplante Aufgaben anlegen
 - etwas hochladen (GitHub, Cloud), veröffentlichen oder verschicken
 Lesen, prüfen und Vorschläge machen ist immer erlaubt.
+**Ausnahme:** Einträge ins Fehlerbuch und in die Wissensdateien macht der Chat sofort selbst, ohne zu fragen, und meldet sie danach kurz (siehe CLAUDE.md).
 
 ## Genau hinschauen
 - Bilder vergrößern und wirklich ansehen, bevor man sie deutet.
