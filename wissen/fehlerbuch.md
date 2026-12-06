@@ -1,0 +1,17 @@
+# Fehlerbuch
+
+Jeder Eintrag: Datum, was schiefging, die Regel daraus. Vor jeder Arbeit lesen. Kein Fehler darf sich wiederholen.
+
+## 2026-12-06
+- **Ohne zu fragen gehandelt:** Neue Chats und eine Cloud-Umgebung angelegt und versucht, Mikes Dateien hochzuladen. → Regel: Für alles, was etwas anlegt, hochlädt oder verschickt, vorher Mikes Ja einholen.
+- **Vor-Ort-Fotos vorgeschlagen,** obwohl Mike keine längeren Strecken fährt. → Regel: Umgebung aus Luftbildern rekonstruieren, nie Fahrten vorschlagen.
+- **Luftbild falsch gedeutet** (Lage von Garage und Erker mehrfach falsch), weil Bilder unterschiedlich gedreht waren und nicht vergrößert wurden. → Regel: Nach Norden ausgerichtete Draufsicht anfordern, Ausschnitt vergrößern, bei Unklarheit mit Antwortmöglichkeiten fragen.
+- **Kulisse aus einem anderen Haus übernommen.** → Regel: Jedes Haus bekommt seine eigene Umgebung. Nichts aus anderen Projekten kopieren ohne Mikes ausdrückliches Ja.
+- **Zugriff behauptet,** obwohl der Chat in der Cloud lief bzw. Webseiten gesperrt waren. → Regel: Vorher sagen, worauf man Zugriff hat.
+- **Zu große ZIP verschickt** (40 MB, Grenze 30 MB). → Regel: Bilder als JPG, unter 30 MB.
+
+## 2026-11 (Vertrieb)
+- **Aufgaben als offen genannt,** die Mike längst erledigt hatte. → Regel: Vor jedem Vorschlag die Zentrale (Aufgaben, Status) lesen.
+- **LinkedIn-Umfrage:** 0 Stimmen nach 4 Tagen. → Lehre: Umfragen funktionieren bei Mikes Publikum nicht.
+- **Absage eines Bauträgers mit Anlegerprojekten.** → Lehre: Zielgruppe sind Käufer, die selbst einziehen.
+- **Vertriebstexte:** Nie „KI“ im Zusammenhang mit den Häusern. Keine Beteuerung „nicht mit KI“, stattdessen zeigen (Echtzeit-Aufnahme, Grundriss neben Modell).
