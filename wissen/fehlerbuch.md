@@ -9,6 +9,7 @@ Jeder Eintrag: Datum, was schiefging, die Regel daraus. Vor jeder Arbeit lesen. 
 - **Kulisse aus einem anderen Haus übernommen.** → Regel: Jedes Haus bekommt seine eigene Umgebung. Nichts aus anderen Projekten kopieren ohne Mikes ausdrückliches Ja.
 - **Zugriff behauptet,** obwohl der Chat in der Cloud lief bzw. Webseiten gesperrt waren. → Regel: Vorher sagen, worauf man Zugriff hat.
 - **Zu große ZIP verschickt** (40 MB, Grenze 30 MB). → Regel: Bilder als JPG, unter 30 MB.
+- **Text für einen anderen Chat als Anweisung an Mike formuliert** („schreib ihm …“, „sein Eintrag“). Mike hat ihn direkt weitergegeben, der andere Chat musste den Sinn erraten. → Regel: Was Mike in einen anderen Chat einfügen soll, als fertigen Block zum Kopieren schreiben, direkt an diesen Chat gerichtet, und klar davon trennen, was nur für Mike ist.
 
 ## 2026-11 (Vertrieb)
 - **Aufgaben als offen genannt,** die Mike längst erledigt hatte. → Regel: Vor jedem Vorschlag die Zentrale (Aufgaben, Status) lesen.
