@@ -11,6 +11,9 @@ Jeder Eintrag: Datum, was schiefging, die Regel daraus. Vor jeder Arbeit lesen. 
 - **Zu große ZIP verschickt** (40 MB, Grenze 30 MB). → Regel: Bilder als JPG, unter 30 MB.
 - **Text für einen anderen Chat als Anweisung an Mike formuliert** („schreib ihm …“, „sein Eintrag“). Mike hat ihn direkt weitergegeben, der andere Chat musste den Sinn erraten. → Regel: Was Mike in einen anderen Chat einfügen soll, als fertigen Block zum Kopieren schreiben, direkt an diesen Chat gerichtet, und klar davon trennen, was nur für Mike ist.
 
+## 2026-12-09
+- **Empfehlung auf einen Eindruck gestützt:** Behauptet, geantwortet hätten vor allem die mit einer Kostprobe aus ihrem eigenen Grundriss. Beim Nachzählen in der Zentrale: pro.b bekam genau so eine Kostprobe und hat nicht geantwortet. → Regel: Bevor ich aus „was funktioniert“ eine Empfehlung ableite, in der Zentrale nachzählen. Ein Eindruck ist keine Grundlage.
+
 ## 2026-11 (Vertrieb)
 - **Aufgaben als offen genannt,** die Mike längst erledigt hatte. → Regel: Vor jedem Vorschlag die Zentrale (Aufgaben, Status) lesen.
 - **LinkedIn-Umfrage:** 0 Stimmen nach 4 Tagen. → Lehre: Umfragen funktionieren bei Mikes Publikum nicht.
